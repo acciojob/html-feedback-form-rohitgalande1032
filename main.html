@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form Submission</title>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+    <form action="" method="post">
+        <label for="">Name</label>
+        <input type="text" name="" id="name" minlength="3" maxlength="50" required>
 
+        <label for="">Portfolio</label>
+        <input type="url" name="" id="portfolio" required>
+
+        <label for="">Faviorite Color</label>
+        <input type="color" name="" id="favColor" required>
+
+        <label for="">Likeness</label>
+        <input type="range" name="" id="likeness" required min="1" max="100">
+    </form>
 </body>
-
 </html>
